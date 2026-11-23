@@ -25,9 +25,7 @@ pacman install -S \
 
 # file manager
 pacman install -S \
-  thunar \
-  thunar-archive-plugin \
-  thunar-volman \
+  nautilus \
   file-roller \
   gvfs
 
