@@ -39,3 +39,9 @@ pacman install -S \
 pacman install -S \
   grim \
   slurp
+
+# theming
+pacman install -S \
+  adw-gtk-theme \
+  nwg-look \
+  qt6ct
