@@ -37,7 +37,8 @@ pacman install -S \
   gnome-keyring \
   udisks2 \
   xdg-desktop-hyprland \
-  xdg-desktop-gnome
+  xdg-desktop-gnome \
+  distrobox
 
 # screenshot
 pacman install -S \
