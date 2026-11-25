@@ -8,7 +8,8 @@ echo "Installing Rohan OS packages"
 # Desktop
 pacman -S \
   noctalia \
-  umbriel
+  umbriel \
+  hyprland
 
 # Basic packages
 pacman -S \
@@ -21,6 +22,7 @@ pacman -S \
 # apps
 pacman install -S \
   brave-origin \
+  obsidian \
   zathura
 
 # file manager
@@ -33,7 +35,9 @@ pacman install -S \
 pacman install -S \
   kanshi \
   gnome-keyring \
-  udisks2
+  udisks2 \
+  xdg-desktop-hyprland \
+  xdg-desktop-gnome
 
 # screenshot
 pacman install -S \
