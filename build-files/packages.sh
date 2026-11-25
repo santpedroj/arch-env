@@ -23,7 +23,8 @@ pacman -S \
 pacman install -S \
   brave-origin \
   obsidian \
-  zathura
+  zathura \
+  zed
 
 # file manager
 pacman install -S \
