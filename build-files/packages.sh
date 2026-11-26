@@ -34,11 +34,12 @@ pacman install -S \
 
 # functionality
 pacman install -S \
+  ddcutil \
   kanshi \
   gnome-keyring \
   udisks2 \
-  xdg-desktop-hyprland \
-  xdg-desktop-gnome \
+  xdg-desktop-portal-hyprland \
+  xdg-desktop-portal-gnome \
   distrobox
 
 # screenshot
