@@ -1,0 +1,41 @@
+---
+desktop_packages:
+  - noctalia
+  - umbriel
+  - hyprland
+
+basic_packages:
+  - git
+  - kitty
+  - tmux
+  - neovim
+  - zsh
+
+app_packages:
+  - brave-origin
+  - obsidian
+  - zathura
+  - zed
+
+file_manager_packages:
+  - nautilus
+  - file-roller
+  - gvfs
+
+functionality_packages:
+  - ddcutil
+  - kanshi
+  - gnome-keyring
+  - udisks2
+  - xdg-desktop-portal-hyprland
+  - xdg-desktop-portal-gnome
+  - distrobox
+
+screenshot_packages:
+  - grim
+  - slurp
+
+theming_packages:
+  - adw-gtk-theme
+  - nwg-look
+  - qt6ct
