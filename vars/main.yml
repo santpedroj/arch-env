@@ -1,0 +1,22 @@
+---
+admin_user: admin
+
+admin_group: sudo
+
+ansible_pull_repo: "https://github.com/santpedroj/arch-env.git"
+
+managed_service: ssh
+
+system_files:
+  - src: etc/zsh/zshenv
+    dest: /etc/zsh/zshenv
+    mode: "0644"
+
+  - src: etc/pam.d/greetd
+    dest: /etc/pam.d/greetd
+    mode: "0644"
+
+system_directories:
+  - /etc/zsh
+
+system_timezone: America/Recife

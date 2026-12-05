@@ -1,0 +1,36 @@
+---
+- name: Deploy Arch Env
+  hosts: localhost
+  connection: local
+  become: true
+
+  vars_files:
+    - vars/main.yml
+    - vars/packages.yml
+
+  tasks:
+    # Package management
+    - name: Update package cache and install packages
+      ansible.builtin.package:
+        name: "{{ all_packages }}"
+        state: latest
+
+    # System directories
+    - name: Create system directories
+      ansible.builtin.file:
+        path: "{{ item }}"
+        state: directory
+        owner: root
+        group: root
+        mode: "0755"
+      loop: "{{ system_directories }}"
+
+    # System files
+    - name: Deploy system configuration files
+      ansible.builtin.copy:
+        src: "{{ playbook_dir }}/system-files/{{ item.src }}"
+        dest: "{{ item.dest }}"
+        owner: root
+        group: root
+        mode: "{{ item.mode }}"
+      loop: "{{ system_files }}"

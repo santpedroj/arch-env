@@ -39,3 +39,16 @@ theming_packages:
   - adw-gtk-theme
   - nwg-look
   - qt6ct
+
+all_packages: >-
+  {{
+    [
+      desktop_packages,
+      basic_packages,
+      app_packages,
+      file_manager_packages,
+      functionality_packages,
+      screenshot_packages,
+      theming_packages
+    ] | flatten
+  }}
