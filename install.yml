@@ -34,7 +34,7 @@
     - name: Install packages
       community.general.pacman:
         name: "{{ all_packages }}"
-        state: present
+        state: latest
 
     # --------------------------------
     # System configuration files
